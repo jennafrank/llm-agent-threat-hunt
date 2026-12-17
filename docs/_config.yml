@@ -1,4 +1,4 @@
-title: Hunt 24: TideGlass
+title: "Hunt 24: TideGlass"
 description: "An autonomous AI agent broke into a notebook server and exfiltrated 2.8 million customer records in 52 minutes. A threat hunt in Microsoft Sentinel with KQL."
 theme: jekyll-theme-cayman
 author: Jenna Frank
