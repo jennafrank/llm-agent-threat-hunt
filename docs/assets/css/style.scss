@@ -1,0 +1,27 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Hunt 24: TideGlass colors, matching the repository's banner */
+.page-header {
+  background-color: #0d1117;
+  background-image: linear-gradient(120deg, #0d1117, #4a3a8c);
+}
+.btn { border-color: rgba(255, 255, 255, 0.5); }
+.btn:hover { border-color: #ffffff; background-color: rgba(255, 255, 255, 0.15); }
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 { color: #4a3a8c; }
+.main-content a { color: #5b49a3; }
+.main-content table th { background-color: #efecf9; }
+
+/* Phones: let wide tables scroll instead of overflowing, and keep images fluid */
+.main-content img { max-width: 100%; height: auto; }
+.main-content table { display: block; overflow-x: auto; width: 100%; }
+@media screen and (max-width: 42em) {
+  .main-content table { font-size: 0.85rem; }
+}
