@@ -7,6 +7,10 @@
 > **Hunt 24 — TideGlass** · 1st Place (96/100) · Log(N) Pacific Cyber Range  
 > Analyst: **Jenna Frank** · PacificWatch SOC · September 2026
 
+<p align="center">
+  <strong><a href="https://jennafrank.github.io/llm-agent-threat-hunt/">Project site →</a></strong>
+</p>
+
 ---
 
 ![Hunt 24 – TideGlass Briefing](images/hunt-briefing.png)
@@ -78,7 +82,7 @@ See the [`detections/`](detections/) directory for individual rule files.
 
 - **Framework**: PEAK (Splunk SURGe) + TaHiTI
 - **Platform**: Microsoft Sentinel (KQL)
-- **Hypothesis-driven**: ABLE-scoped hypothesis tested against seven data sources
+- **Hypothesis-driven**: ABLE-scoped hypothesis tested against eight data sources
 - **Blind spots documented**: Rate-limit gaps, secret content limitations, egress pool opacity
 
 ## ATT&CK Coverage
