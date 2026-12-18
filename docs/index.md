@@ -112,6 +112,12 @@ The hypothesis outcome is recorded as **proved, with two links unresolved**: the
 
 ---
 
+## How I used AI
+
+I used Claude (Anthropic) to help draft, format and build parts of this project. I made the decisions and checked the results.
+
+---
+
 ## Read more
 
 - [Full threat hunt report](https://github.com/jennafrank/llm-agent-threat-hunt/blob/main/report.md) — the complete hunt, including the dead ends
